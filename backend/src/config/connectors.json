@@ -1,0 +1,40 @@
+[
+  {
+    "id": "sales-team-db",
+    "name": "Sales Team CRM",
+    "type": "postgres",
+    "host": "placeholder-host",
+    "port": 5432,
+    "database": "sales_crm",
+    "user": "placeholder_user",
+    "password": "placeholder_pass",
+    "table": "outreach_queue",
+    "filters": { "status": "pending" },
+    "parserMode": "fieldmap",
+    "mapping": {
+      "from": "sender_email",
+      "to": "recipient_email",
+      "subject": "email_subject",
+      "body": "email_body"
+    }
+  },
+  {
+    "id": "marketing-team-db",
+    "name": "Marketing Team Outreach",
+    "type": "postgres",
+    "host": "placeholder-host",
+    "port": 5432,
+    "database": "marketing_db",
+    "user": "placeholder_user",
+    "password": "placeholder_pass",
+    "table": "campaigns",
+    "filters": { "sent": false },
+    "parserMode": "fieldmap",
+    "mapping": {
+      "from": "from_address",
+      "to": "contact_email",
+      "subject": "campaign_subject",
+      "body": "campaign_body"
+    }
+  }
+]
